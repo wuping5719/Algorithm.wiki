@@ -10,9 +10,7 @@
    * 首先选取数组左下角的数字。如果该数字等于要查找的数字，查找过程结束；如果该数字大于要查找的数字，剔除这个数字所在的行；如果该数字小于要查找的数字，剔除这个数字所在的列。也就是说，每次剔除一行或一列来缩小查找范围，直至找到要查找的数字，或者查找对应数字失败！
    * 当然除了选择左下角的数字外，也可以选择右上角的数字，查找方法类似。
    * 下面我以Java为编程语言，展示上述算法的处理过程。
-
-`public class FindInPartiallySortedMatrix {
-    public static boolean FindNumber(int[] matrix, int rows, int columns,
+``public static boolean FindNumber(int[] matrix, int rows, int columns,
         int number) {
     boolean found = false;
     if (matrix != null && rows > 0 && columns > 0) {
@@ -31,4 +29,4 @@
         }
     }
     return found;
-    }`
+    }``
